@@ -11,7 +11,9 @@ Based in Colombia's coffee region, I live close to nature and pursue interests i
 
 ----
 
-✍️ writing:
+✍️ Technical writing
+
+In the past, I enjoyed sharing what I learned through technical articles on Medium and DEV Community, which have collectively received over 425,000 views. Here are a few of them:
 - [How to set-up Rails Hotwire live reload](https://dev.to/thomasvanholder/how-to-set-up-rails-hotwire-live-reload-38i9)
 - [How to upgrade Tailwind 2 to Tailwind 3 ](https://dev.to/thomasvanholder/how-to-upgrade-tailwind-2-to-tailwind-3-2a3c) 
 - [How to migrate Rails UJS to Hotwire (Turbo) ](https://dev.to/thomasvanholder/how-to-migrate-rails-ujs-to-hotwire-turbo-hdh)
