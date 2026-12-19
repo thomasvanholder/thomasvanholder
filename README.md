@@ -1,6 +1,6 @@
 I'm a software engineer, former CTO, and builder who enjoys creating beautiful, reliable products that solve real problems.
 
-Most recently, I was CTO at Accountable, where I helped build and scale HIPAA compliance software for growing healthcare and tech companies.
+Most recently, I was CTO at [Accountable](https://accountablehq.com/), where I helped build and scale HIPAA compliance software for growing healthcare and tech companies.
 
 I enjoy staying hands-on across the stack (Ruby on Rails, Hotwire, Stimulus, Tailwind CSS) and embracing AI as part of my engineering workflow. I care deeply about clean architecture, thoughtful product design, long-term maintainability, and shipping without unnecessary complexity.
 
