@@ -1,8 +1,12 @@
-I'm a software engineer and CTO who enjoys building beautiful, reliable products that solve real problems.
+I'm a software engineer, former CTO, and builder who enjoys creating beautiful, reliable products that solve real problems.
 
-Most recently CTO at Accountable, where I helped build HIPAA compliance software for growing healthcare and tech companies. I stay hands-on across the stack (Ruby on Rails, Hotwire/Stimulus, TailwindCSS) while heavily collaborating with AI tools to build internal and external software solutions. I care deeply about writing beautiful, well-architected code that translates to high product quality, long-term maintainability, and shipping without unnecessary complexity. 
+Most recently, I was CTO at Accountable, where I helped build and scale HIPAA compliance software for growing healthcare and tech companies.
 
-Based in Colombia's coffee region, I'm living close to nature and pursuing interests in sustainable living, indigenous wisdom, philosophy, travel, and building our homestead.
+I enjoy staying hands-on across the stack (Ruby on Rails, Hotwire, Stimulus, Tailwind CSS) and embracing AI as part of my engineering workflow. I care deeply about clean architecture, thoughtful product design, long-term maintainability, and shipping without unnecessary complexity.
+
+I'm currently building [Precio Solar](https://www.preciosolar.co/), an independent comparison platform that makes solar energy equipment more accessible and pricing more transparent in Colombia. It's a project born out of a personal need and my interest in renewable energy.
+
+Based in Colombia's coffee region, I live close to nature and pursue interests in sustainable living, indigenous wisdom, philosophy, travel, and building our family homestead.
 
 
 ----
