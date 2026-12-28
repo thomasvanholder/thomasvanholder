@@ -1,12 +1,12 @@
-I'm a software engineer, former CTO, and builder who enjoys creating beautiful, reliable products that solve real problems.
+I'm a software engineer, former CTO and builder by nature. I particularly enjoy working with founders and small product teams, figuring out what is worth building and turning ideas into reality.
 
-Most recently, I was CTO at [Accountable](https://accountablehq.com/), where I helped build and scale HIPAA compliance software for growing healthcare and tech companies.
+Most recently, I was CTO at Accountable, where I led product and engineering while remaining hands-on. I also hired and led a distributed team across South America, spanning engineering, design, marketing and customer success.
 
-I enjoy staying hands-on across the stack (Ruby on Rails, Hotwire, Stimulus, Tailwind CSS) and embracing AI as part of my engineering workflow. I care deeply about clean architecture, thoughtful product design, long-term maintainability, and shipping without unnecessary complexity.
+I'm a big fan of Ruby on Rails and believe in simplicity, thoughtful product design and long-term maintainability. I'm particularly interested in how AI is transforming software engineering and how we can leverage coding agents to build better products.
 
-I'm currently building [Precio Solar](https://www.preciosolar.co/), an independent comparison platform that makes solar energy equipment more accessible and pricing more transparent in Colombia. It's a project born out of a personal need and my interest in renewable energy.
+I'm currently building Precio Solar, an independent platform making solar energy equipment more accessible and pricing more transparent in Colombia.
 
-Based in Colombia's coffee region, I live close to nature and pursue interests in sustainable living, indigenous wisdom, philosophy, travel, and building our family homestead.
+Originally from Belgium, I now live in Colombia's coffee region with my wife and son. Outside technology, I'm interested in philosophy, indigenous wisdom, sustainable living, travel and building our family homestead.
 
 
 ----
